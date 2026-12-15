@@ -180,15 +180,15 @@ Let V represent accessible cells and E represent valid connections.
 - Support larger maze dimensions.
 - Add diagonal movement.
 
-## 👨 Author
+##  Author
 
-**Name:** Your Name
+**Name:** Navya Sharma 
 
 **Course:** B.Tech
 
-**Branch:** Your Branch
+**Branch:** AI-DS
 
-**College:** Your College Name
+**College:** Arya College of Engineering
 
 ##  License
 
