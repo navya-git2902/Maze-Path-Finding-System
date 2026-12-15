@@ -1,10 +1,10 @@
-# 🧩 Maze Path Finding System
+#  Maze Path Finding System
 
 A console-based Maze Path Finding System developed using **C Programming Language** and **Data Structures and Algorithms (DSA)**.
 
 This project demonstrates Graph, Breadth-First Search (BFS), Depth-First Search (DFS), and Queue through a practical maze-solving application.
 
-## 📌 Project Overview
+##  Project Overview
 
 The Maze Path Finding System is designed to find a path between a starting point and a destination inside a maze.
 
@@ -17,7 +17,7 @@ The project implements two graph traversal algorithms:
 
 The application runs entirely in the terminal without any graphical interface.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Understand graph representation and traversal.
 - Implement BFS using a manually implemented queue.
@@ -26,7 +26,7 @@ The application runs entirely in the terminal without any graphical interface.
 - Compare BFS and DFS.
 - Apply DSA concepts to a real-world pathfinding problem.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -37,7 +37,7 @@ The application runs entirely in the terminal without any graphical interface.
 | Structures | Graph and queue implementation |
 | Recursion | DFS implementation |
 
-## 🧠 DSA Concepts Used
+##  DSA Concepts Used
 
 ### 1. Graph
 
@@ -55,7 +55,7 @@ DFS explores one direction as deeply as possible before backtracking. It uses re
 
 A queue follows the FIFO (First In, First Out) principle. It is implemented manually using an array and is used in BFS.
 
-## ✨ Features
+##  Features
 
 - Console-based maze representation.
 - Two predefined maze options.
@@ -71,7 +71,7 @@ A queue follows the FIFO (First In, First Out) principle. It is implemented manu
 - Invalid input handling.
 - Unreachable destination handling.
 
-## 🔣 Maze Symbols
+##  Maze Symbols
 
 | Symbol | Meaning |
 |---|---|
@@ -81,7 +81,7 @@ A queue follows the FIFO (First In, First Out) principle. It is implemented manu
 | . | Empty Path |
 | * | Final Discovered Path |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Maze-Path-Finding-System/
@@ -91,13 +91,13 @@ Maze-Path-Finding-System/
 └── .gitignore
 ```
 
-## 💻 Requirements
+##  Requirements
 
 - GCC Compiler
 - Visual Studio Code (recommended)
 - Windows / Linux / macOS
 
-## 🚀 How to Run
+##  How to Run
 
 ### Step 1: Clone Repository
 
@@ -131,7 +131,7 @@ Linux/macOS:
 ./maze
 ```
 
-## 📋 Main Menu
+##  Main Menu
 
 ```text
 ========================================
@@ -146,7 +146,7 @@ Linux/macOS:
 ========================================
 ```
 
-## 📊 Algorithm Complexity
+##  Algorithm Complexity
 
 Let V represent accessible cells and E represent valid connections.
 
@@ -155,7 +155,7 @@ Let V represent accessible cells and E represent valid connections.
 | BFS | O(V + E) | O(V) |
 | DFS | O(V + E) | O(V) |
 
-## 🔍 BFS vs DFS
+##  BFS vs DFS
 
 | BFS | DFS |
 |---|---|
@@ -164,7 +164,7 @@ Let V represent accessible cells and E represent valid connections.
 | Finds shortest path in an unweighted graph | Does not guarantee shortest path |
 | Follows FIFO | Uses function call stack |
 
-## ⚠️ Limitations
+## Limitations
 
 - Maximum maze dimensions are 20 × 20.
 - Only four-directional movement is supported.
@@ -172,7 +172,7 @@ Let V represent accessible cells and E represent valid connections.
 - The application uses a console interface.
 - DFS uses recursion.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Implement Dijkstra's algorithm.
 - Implement A* pathfinding.
@@ -180,7 +180,7 @@ Let V represent accessible cells and E represent valid connections.
 - Support larger maze dimensions.
 - Add diagonal movement.
 
-## 👨‍💻 Author
+## 👨 Author
 
 **Name:** Your Name
 
@@ -190,6 +190,6 @@ Let V represent accessible cells and E represent valid connections.
 
 **College:** Your College Name
 
-## 📜 License
+##  License
 
 This project is developed for educational and academic purposes.
